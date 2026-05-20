@@ -21,3 +21,4 @@ a,b,c = "mango","apple","biscuit"
 #d,e,f ="orange";
 
 print(type(a))
+#dir(modulename) - this will print all the module name in python

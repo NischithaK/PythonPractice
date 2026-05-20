@@ -12,7 +12,7 @@ print("apple" in a);
 list1.insert(2,99);
 print(list1);
 
-list1.append(21)
+list1.append(21);
 
 #to concatenate two list:
 list1.append(a)
